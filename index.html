@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f20d18">
-<meta name="description" content="Paintings by Welswick.">
-<title>Welswick — Paintings</title>
+<meta name="description" content="Paintings by Wyatt Elswick.">
+<title>Wyatt Elswick — Paintings</title>
 <style>
 :root { --red:#f20d18; --ink:#171313; --paper:#fff8f4; }
 * { box-sizing:border-box; }
@@ -29,6 +29,10 @@ nav a:hover { border-color:currentColor; }
 .artwork-button:hover img { transform:scale(1.012); }
 figcaption { padding-top:12px; font-size:.75rem; letter-spacing:.04em; }
 section.info { border-top:1px solid rgba(255,248,244,.55); padding:clamp(32px,6vw,80px) clamp(20px,5vw,72px); display:grid; grid-template-columns:1fr 2fr; gap:28px; }
+.artist-statement { max-width:760px; }
+.artist-statement h3 { margin:0 0 12px; font-size:clamp(1.25rem,2.2vw,1.9rem); line-height:1.15; font-weight:500; }
+.artist-statement p { margin:0 0 1.15em; max-width:680px; font-size:clamp(1rem,1.5vw,1.15rem); line-height:1.55; }
+.artist-statement p:last-child { margin-bottom:0; }
 .info h2 { margin:0; text-transform:uppercase; font-size:.78rem; letter-spacing:.15em; }
 .info p { margin:0; max-width:680px; font-size:clamp(1.15rem,2vw,1.7rem); line-height:1.35; }
 footer { padding:28px clamp(20px,5vw,72px) 40px; display:flex; justify-content:space-between; gap:20px; font-size:.75rem; }
@@ -55,20 +59,20 @@ footer { padding:28px clamp(20px,5vw,72px) 40px; display:flex; justify-content:s
 <main>
   <section class="intro">
     <p class="kicker">Selected paintings</p>
-    <h2>A collection of paintings by Welswick.</h2>
+    <h2>A collection of paintings by Wyatt Elswick.</h2>
   </section>
   <section class="gallery" id="paintings" aria-label="Painting gallery">
       <figure class="artwork">
         <button class="artwork-button" type="button" aria-label="View Untitled painting larger" onclick="openLightbox(this)">
           <img src="images/painting-01.jpg" alt="Untitled painting" loading="lazy">
         </button>
-        <figcaption>Untitled painting</figcaption>
+        <figcaption>The Hatching of a Poached Egg</figcaption>
       </figure>
       <figure class="artwork">
         <button class="artwork-button" type="button" aria-label="View Untitled painting larger" onclick="openLightbox(this)">
           <img src="images/painting-02.jpg" alt="Untitled painting" loading="lazy">
         </button>
-        <figcaption>Untitled painting</figcaption>
+        <figcaption>The Angel and the Archer</figcaption>
       </figure>
       <figure class="artwork">
         <button class="artwork-button" type="button" aria-label="View Blind Gullmonk larger" onclick="openLightbox(this)">
@@ -112,14 +116,173 @@ footer { padding:28px clamp(20px,5vw,72px) 40px; display:flex; justify-content:s
         </button>
         <figcaption>Untitled painting</figcaption>
       </figure>
+
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Tomorrow We&#x27;Ll Take Our Breakfast In The Yard larger" onclick="openLightbox(this)">
+          <img src="images/tomorrow%20we_ll%20take%20our%20breakfast%20in%20the%20yard.jpg" alt="Tomorrow We&#x27;Ll Take Our Breakfast In The Yard" loading="lazy">
+        </button>
+        <figcaption>Tomorrow We&#x27;Ll Take Our Breakfast In The Yard</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Inside The Golden Days Of Missing You larger" onclick="openLightbox(this)">
+          <img src="images/inside%20the%20golden%20days%20of%20missing%20you.jpg" alt="Inside The Golden Days Of Missing You" loading="lazy">
+        </button>
+        <figcaption>Inside The Golden Days Of Missing You</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Seagull Monk larger" onclick="openLightbox(this)">
+          <img src="images/seagull%20monk.jpg" alt="Seagull Monk" loading="lazy">
+        </button>
+        <figcaption>Seagull Monk</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Blue Traveller larger" onclick="openLightbox(this)">
+          <img src="images/blue%20traveller.jpg" alt="Blue Traveller" loading="lazy">
+        </button>
+        <figcaption>Blue Traveller</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Harvest Town larger" onclick="openLightbox(this)">
+          <img src="images/harvest%20town.jpg" alt="Harvest Town" loading="lazy">
+        </button>
+        <figcaption>Harvest Town</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Insect Politics larger" onclick="openLightbox(this)">
+          <img src="images/insect%20politics.jpg" alt="Insect Politics" loading="lazy">
+        </button>
+        <figcaption>Insect Politics</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Three Headed Angel larger" onclick="openLightbox(this)">
+          <img src="images/three%20headed%20angel.jpg" alt="Three Headed Angel" loading="lazy">
+        </button>
+        <figcaption>Three Headed Angel</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Bather With Scarf larger" onclick="openLightbox(this)">
+          <img src="images/bather%20with%20scarf.jpg" alt="Bather With Scarf" loading="lazy">
+        </button>
+        <figcaption>Bather With Scarf</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Heartbroken Ghost larger" onclick="openLightbox(this)">
+          <img src="images/heartbroken%20ghost.jpg" alt="Heartbroken Ghost" loading="lazy">
+        </button>
+        <figcaption>Heartbroken Ghost</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Mischief larger" onclick="openLightbox(this)">
+          <img src="images/mischief.jpg" alt="Mischief" loading="lazy">
+        </button>
+        <figcaption>Mischief</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Jacob Wrestles The Angel larger" onclick="openLightbox(this)">
+          <img src="images/jacob%20wrestles%20the%20angel.jpg" alt="Jacob Wrestles The Angel" loading="lazy">
+        </button>
+        <figcaption>Jacob Wrestles The Angel</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Leftovers larger" onclick="openLightbox(this)">
+          <img src="images/leftovers.jpg" alt="Leftovers" loading="lazy">
+        </button>
+        <figcaption>Leftovers</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Iceman&#x27;S Day Off larger" onclick="openLightbox(this)">
+          <img src="images/iceman_s%20day%20off.jpg" alt="Iceman&#x27;S Day Off" loading="lazy">
+        </button>
+        <figcaption>Iceman&#x27;S Day Off</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View The Empress And Her Two-Headed Serpant larger" onclick="openLightbox(this)">
+          <img src="images/the%20empress%20and%20her%20two-headed%20serpant.jpg" alt="The Empress And Her Two-Headed Serpant" loading="lazy">
+        </button>
+        <figcaption>The Empress And Her Two-Headed Serpant</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Ouroboros larger" onclick="openLightbox(this)">
+          <img src="images/ouroboros.jpg" alt="Ouroboros" loading="lazy">
+        </button>
+        <figcaption>Ouroboros</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Deluge larger" onclick="openLightbox(this)">
+          <img src="images/deluge.jpg" alt="Deluge" loading="lazy">
+        </button>
+        <figcaption>Deluge</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Sigil No 2 larger" onclick="openLightbox(this)">
+          <img src="images/sigil%20no%202.jpg" alt="Sigil No 2" loading="lazy">
+        </button>
+        <figcaption>Sigil No 2</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Carcass In The Sea larger" onclick="openLightbox(this)">
+          <img src="images/carcass%20in%20the%20sea.jpeg" alt="Carcass In The Sea" loading="lazy">
+        </button>
+        <figcaption>Carcass In The Sea</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Trunk larger" onclick="openLightbox(this)">
+          <img src="images/trunk.jpg" alt="Trunk" loading="lazy">
+        </button>
+        <figcaption>Trunk</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View God Of Root Beer Falls Down To Earth larger" onclick="openLightbox(this)">
+          <img src="images/god%20of%20root%20beer%20falls%20down%20to%20earth.jpg" alt="God Of Root Beer Falls Down To Earth" loading="lazy">
+        </button>
+        <figcaption>God Of Root Beer Falls Down To Earth</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View The Hole larger" onclick="openLightbox(this)">
+          <img src="images/the%20hole.jpg" alt="The Hole" loading="lazy">
+        </button>
+        <figcaption>The Hole</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Crucifixion With Snake larger" onclick="openLightbox(this)">
+          <img src="images/crucifixion%20with%20snake.jpg" alt="Crucifixion With Snake" loading="lazy">
+        </button>
+        <figcaption>Crucifixion With Snake</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Hill larger" onclick="openLightbox(this)">
+          <img src="images/hill.jpg" alt="Hill" loading="lazy">
+        </button>
+        <figcaption>Hill</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Pesticide Patti larger" onclick="openLightbox(this)">
+          <img src="images/pesticide%20patti.jpg" alt="Pesticide Patti" loading="lazy">
+        </button>
+        <figcaption>Pesticide Patti</figcaption>
+      </figure>
+      <figure class="artwork">
+        <button class="artwork-button" type="button" aria-label="View Nocturne With Cats larger" onclick="openLightbox(this)">
+          <img src="images/nocturne%20with%20cats.jpg" alt="Nocturne With Cats" loading="lazy">
+        </button>
+        <figcaption>Nocturne With Cats</figcaption>
+      </figure>
   </section>
   <section class="info" id="about">
     <h2>About</h2>
-    <p>Welswick is a painter. This portfolio brings together a selection of paintings. Artist biography and statement to be added.</p>
+    <div class="artist-statement">
+      <h3>The Artist Rambles About Painting and Calls it a Statement</h3>
+      <p><em>Wyatt Elswick</em></p>
+      <p>Painting is serious, life-or-death work. Simultaneously, it’s ridiculously fun. There’s no better way to fight your own humanity than to smear colors around a canvas for a few hours. This fusion of opposites characterizes a lot of what I make. I’m often seeking that ramshackle sort of unity that is built up by things that shouldn’t connect, but do anyways.</p>
+      <p>Humor plays an important role in my work, too. It’s a necessary tool for opening any locked door. Confronting something unfamiliar can be uncomfortable, especially when you don’t yet understand it. A joke creates a middle ground, allowing you to love something from a distance while keeping your sense of self intact. Over time, you begin to defrost the idea in a sort of psychological microwave, until you feel ready to fully claim it as your own—without the shield of irony.</p>
+      <p>Murakami once said something like “There’s basically a limited number of stories one writer can seriously relate to in their lifetime. All we can do is take that limited palette of motifs, change the approach and methods as we go, and rewrite them in all sorts of ways.”</p>
+      <p>Well, I’m 22 now and getting ready to leave my art student nest. I hope to have a long life of painting ahead of me. Still, I think I understand what he means by this. I can already feel it, when I hold a brush up in an all too familiar way. Or when I load a thick glob of cadmium red onto my palette. It’s in the long flowing hair, the basset hounds, the yolk of the egg, the far off sun in a landscape. These things are always changing, yet they breathe the same breath as I do, all the time. I’m still trying to grasp why I paint a lot of the things that I do. What am I searching for? I wonder at times if it&#x27;s just a rogue sensibility looking to satisfy itself.</p>
+      <p>Whatever it is, it continues to bring me renewed curiosity and excitement—and allowed all of these paintings to be made this year. All I want to do is follow this crooked path and let it take me wherever it likes. I can’t begin to imagine how my paintings will change 10, 20, or 30 years from now—and I wouldn’t want to know, anyway.</p>
+    </div>
   </section>
   <section class="info" id="contact">
     <h2>Contact</h2>
-    <p>For inquiries, please contact <a href="mailto:hello@welswick.com">hello@welswick.com</a>.</p>
+    <p>For inquiries, please contact <a href="mailto:welswick88@gmail.com">welswick88@gmail.com</a>.</p>
   </section>
 </main>
 <footer><span>Welswick</span><span>Selected paintings</span></footer>
